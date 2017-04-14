@@ -41,3 +41,6 @@ Tutoriais mais longos permitem visualização em tela cheia. A escolha de stream
 2. converte para montar no GIMP (por vezes melhor gerar primeiro a *gif* animada) com [dicas aqui](https://askubuntu.com/a/837574/439867) ou direto `convert input.mp4 out.gif`. 
 
 ![](https://raw.githubusercontent.com/wiki/pixelmatix/AnimatedGIFs/ResizeAndCrop15.png)
+
+para ver o resultado via terminal `animate out.gif`
+
