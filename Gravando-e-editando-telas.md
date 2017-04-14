@@ -44,3 +44,5 @@ Tutoriais mais longos permitem visualização em tela cheia. A escolha de stream
 
 para ver o resultado via terminal `animate out.gif`
 
+No [GIMP, tutorial](https://www.gimp.org/tutorials/Simple_Animations/). [2](https://www.maketecheasier.com/create-gifs-command-tool-ubuntu/)
+
