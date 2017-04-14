@@ -1,4 +1,4 @@
-Ilustrações e animações são fundamentais para um bom guia. O usuário "bate o olho e entende".
+Ilustrações e animações são fundamentais para um bom guia. O usuário "bate o olho e entende".  Esse é um dos diferenciais que distinguem os materiais deste projeto, de um Guia comum. O ideal é que seja sempre um tutorial ilustrado. As diretivas da [WikiHow](http://www.wikihow.com) até certo ponto servem de modelo.
 
 ## Ilustrações baseadas em print-screen
 
