@@ -1,6 +1,7 @@
 Ilustrações e animações são fundamentais para um bom guia. O usuário "bate o olho e entende".  Esse é um dos diferenciais que distinguem os materiais deste projeto, de um Guia comum. O ideal é que seja sempre um tutorial ilustrado. As diretivas da [WikiHow](http://www.wikihow.com) até certo ponto servem de modelo (ver por exemplo [Write-a-How-To-Article](http://www.wikihow.com/Write-a-How-To-Article) e [Adapt-Your-Style-of-Writing](http://www.wikihow.com/Adapt-Your-Style-of-Writing)).
 
 ## Ilustrações baseadas em print-screen
+
 Quando não for possível uma animação, destaque com clareza o que é instrução do que é comentário do guia. [Exemplo de destaque da sua seta](http://www.wikihow.com/Format-a-wikiHow-Article#/Image:Create-a-Heading-in-wikiHow-Step-4.jpg).
 
 Usando [GIMP](https://www.gimp.org/) ou Photoshop, algumas poucas operações são necessárias:
@@ -17,6 +18,13 @@ Usando linhas de comando ([Imagemagick command-line tools](https://www.imagemagi
 ## Animações baseadas em print-screen
 
 Quando usar gif-animada, MP4 ou Youtube?  A recomendação neste guia é priorizar a [gif-animada](https://pt.wikipedia.org/wiki/Graphics_Interchange_Format) sempre que forem trechos curtos (não mais que 30 segundos) e for possível a edição (recortes e adequação do tempo).
+
+A ferramenta recomendada atualmente pela equipe do projeto Miniguias é a Avidemux:
+
+* [instalação do Avidemux v2.6+ no UBUNTU 16LTS](https://askubuntu.com/questions/865440/how-do-i-install-avidemux-on-ubuntu-16-04-1
+) ([detalhes](http://tipsonubuntu.com/2016/09/18/avidemux-2-6-14-released-install-ubuntu-16-04/))
+
+* [ABC do Avidemux](http://www.wikihow.com/Edit-Video-With-Avidemux)
 
 ### Rápidas
 Fazer uso de regiões menores da tela (botão, box, etc.) e 
