@@ -26,10 +26,18 @@ A ferramenta recomendada atualmente pela equipe do projeto Miniguias é a Avidem
 
 * [ABC do Avidemux](http://www.wikihow.com/Edit-Video-With-Avidemux)
 
+.. UM LIXO NO LINUX, não instala.
+
 ### Rápidas
 Fazer uso de regiões menores da tela (botão, box, etc.) e 
 
 ### Longas
 Tutoriais mais longos permitem visualização em tela cheia. A escolha de streamming depende da duração e eventualmente do peso do filme. Mais pesados e longos devem ser distribuidos via Youtube e similares. Distribuição de arquivo MP4 é recomendado até 1Mb (??) ...
  
+## Solução real e que funciona no UBUNTU
 
+1. crop direto do MP4: `ffmpeg -i tela1-entrandoViaOKBR.mp4 -filter:v "crop=640:480:0:0" out.mp4`
+
+2. converte para montar no GIMP (por vezes melhor gerar primeiro a *gif* animada) com [dicas aqui](https://askubuntu.com/a/837574/439867) ou direto `convert input.mp4 out.gif`. 
+
+![](https://raw.githubusercontent.com/wiki/pixelmatix/AnimatedGIFs/ResizeAndCrop15.png)
