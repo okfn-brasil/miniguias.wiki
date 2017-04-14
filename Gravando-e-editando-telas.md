@@ -1,8 +1,21 @@
-Ilustrações e animações são fundamentais para um bom guia. O usuário "bate o olho e entende".  Esse é um dos diferenciais que distinguem os materiais deste projeto, de um Guia comum. O ideal é que seja sempre um tutorial ilustrado. As diretivas da [WikiHow](http://www.wikihow.com) até certo ponto servem de modelo.
+Ilustrações e animações são fundamentais para um bom guia. O usuário "bate o olho e entende".  Esse é um dos diferenciais que distinguem os materiais deste projeto, de um Guia comum. O ideal é que seja sempre um tutorial ilustrado. As diretivas da [WikiHow](http://www.wikihow.com) até certo ponto servem de modelo (ver por exemplo [Write-a-How-To-Article](http://www.wikihow.com/Write-a-How-To-Article) e [Adapt-Your-Style-of-Writing](http://www.wikihow.com/Adapt-Your-Style-of-Writing)).
 
 ## Ilustrações baseadas em print-screen
+Quando não for possível uma animação, destaque com clareza o que é instrução do que é comentário do guia. [Exemplo de destaque da sua seta](http://www.wikihow.com/Format-a-wikiHow-Article#/Image:Create-a-Heading-in-wikiHow-Step-4.jpg).
+
+Usando [GIMP](https://www.gimp.org/) ou Photoshop, algumas poucas operações são necessárias:
+* *cut*: recortar região de foco.
+
+* *resize*: reduzir a região de foco para não ocupar espaço demais no texto, ou dar ideia de "mancha de texto" mais do que o texto que aparece na imagem (neste caso blur gaussian pode também ajudar).
+
+* *select and blur* ou *select and brightness*: é possível destacar objetos da imagem dando ao restante (fundo) menos brilho ou menos contraste. 
+
+* *export as* PNG ou JPG: em geral o PNG é melhor para imagens pequenas e/ou uniformes (ex. tela de texto). Na dúvida usar JPG com baixa ou nenhuma compressão. Se deu trabalho ou tem dúvida de ter alcançado a qualidade ideal no tratamento, gravar na pasta `original-assets` a cópia da versão sem compactação e sem tratamento, para que no futuro você ou outros colaboradores possam refazer uma versão de melhor qualidade.
+
+Usando linhas de comando ([Imagemagick command-line tools](https://www.imagemagick.org/script/command-line-tools.php)): para operações em lote. Em alguns casos o GIMP também pode ser usado.
 
 ## Animações baseadas em print-screen
+
 Quando usar gif-animada, MP4 ou Youtube?  A recomendação neste guia é priorizar a [gif-animada](https://pt.wikipedia.org/wiki/Graphics_Interchange_Format) sempre que forem trechos curtos (não mais que 30 segundos) e for possível a edição (recortes e adequação do tempo).
 
 ### Rápidas
