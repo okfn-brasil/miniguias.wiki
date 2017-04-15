@@ -46,3 +46,18 @@ para ver o resultado via terminal `animate out.gif`
 
 No [GIMP, tutorial](https://www.gimp.org/tutorials/Simple_Animations/). [2](https://www.maketecheasier.com/create-gifs-command-tool-ubuntu/)
 
+----
+
+Lembrete
+
+
+ 
+* Split: `ffmpeg -i fromOKBR.mp4 -f image2 fromOK-%07d.png` (or jpg)
+
+* join: `ffmpeg -framerate 9 -i fromOK-%07d.png lixx2.mp4`  or best quality gif
+
+* `convert lixx2.mp4 lixx2b.gif`
+
+* ... GIMP edit .. save-as gif and checkbox of animation
+
+
